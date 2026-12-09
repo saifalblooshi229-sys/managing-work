@@ -1,0 +1,17 @@
+{
+    "version": 1,
+    "initialization": "module",
+    "canvases": [
+        {
+            "id": "canvas-demo",
+            "displayName": "Canvas Demo",
+            "description": "A minimal starter canvas served from a loopback HTTP server.",
+            "actions": [
+                {
+                    "name": "example_action",
+                    "description": "Return the instance ID of the open canvas."
+                }
+            ]
+        }
+    ]
+}
